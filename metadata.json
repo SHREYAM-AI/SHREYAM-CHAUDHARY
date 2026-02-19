@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AIMS - AI-Powered Management School",
+  "description": "A next-generation management education platform featuring AI tutors, adaptive learning paths, real-time attendance tracking, and AI-generated assessments.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
